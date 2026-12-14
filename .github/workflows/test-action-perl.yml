@@ -54,7 +54,7 @@ jobs:
         version: ${{ fromJson(needs.test-output-method-setup.outputs.version-matrix) }}
     steps:
       - name: Set Up Perl ${{ matrix.version }}
-        uses: shogo82148/actions-setup-perl@3b59bd33efdae98406a9bc4b75a4aa041e11993a  # v1.44.4
+        uses: shogo82148/actions-setup-perl@5ea674d4659deeadfc66a192e90a239404c012f2  # v1.44.6
         with:
           perl-version: ${{ matrix.version }}
 
@@ -83,7 +83,7 @@ jobs:
         version: ${{ fromJson(needs.test-output-method-setup-eol.outputs.version-matrix) }}
     steps:
       - name: Set Up Perl ${{ matrix.version }}
-        uses: shogo82148/actions-setup-perl@3b59bd33efdae98406a9bc4b75a4aa041e11993a  # v1.44.4
+        uses: shogo82148/actions-setup-perl@5ea674d4659deeadfc66a192e90a239404c012f2  # v1.44.6
         with:
           perl-version: ${{ matrix.version }}
 
@@ -110,7 +110,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Set Up Perl ${{ needs.test-output-method-setup-highest-only.outputs.highest-version }}
-        uses: shogo82148/actions-setup-perl@3b59bd33efdae98406a9bc4b75a4aa041e11993a  # v1.44.4
+        uses: shogo82148/actions-setup-perl@5ea674d4659deeadfc66a192e90a239404c012f2  # v1.44.6
         with:
           perl-version: ${{ needs.test-output-method-setup-highest-only.outputs.highest-version }}
 
@@ -138,7 +138,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Set Up Perl ${{ needs.test-output-method-setup-highest-only-strip-patch.outputs.highest-version }}
-        uses: shogo82148/actions-setup-perl@3b59bd33efdae98406a9bc4b75a4aa041e11993a  # v1.44.4
+        uses: shogo82148/actions-setup-perl@5ea674d4659deeadfc66a192e90a239404c012f2  # v1.44.6
         with:
           perl-version: ${{ needs.test-output-method-setup-highest-only-strip-patch.outputs.highest-version }}
 
